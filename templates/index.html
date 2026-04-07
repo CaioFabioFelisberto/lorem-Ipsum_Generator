@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorem Ipsum Generator</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <main class="page">
+        <section class="card">
+            <span class="eyebrow">Lorem ipsum generator</span>
+            <h3>Quick, easy, and beautiful.</h3>
+            <p class="subtitle">Click on the button to generate a beutiful and elegant lorem ipsum text.</p>
+
+            <form action="{{url_for('index')}}" method="POST" class="actions">
+                <button type="submit">Generate Lorem Ipsum</button>
+            </form>
+
+            <p class="output">{{ lorem_ipsum or 'Your generated text will appear here.' }}</p>
+        </section>
+    </main>
+</body>
+</html>

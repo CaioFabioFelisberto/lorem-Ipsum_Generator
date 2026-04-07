@@ -1,0 +1,120 @@
+* {
+	box-sizing: border-box;
+}
+
+html, body {
+	margin: 0;
+	min-height: 100%;
+}
+
+body {
+	min-height: 100vh;
+	display: grid;
+	place-items: center;
+	padding: 24px;
+	color: #123524;
+	background:
+		radial-gradient(circle at top, rgba(173, 214, 178, 0.35), transparent 36%),
+		linear-gradient(180deg, #f4fbf4 0%, #e4f3e7 100%);
+	font-family: Georgia, "Times New Roman", serif;
+}
+
+.page {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+}
+
+.card {
+	width: min(680px, 100%);
+	padding: 40px;
+	border: 1px solid rgba(50, 110, 70, 0.14);
+	border-radius: 24px;
+	background: rgba(255, 255, 255, 0.78);
+	box-shadow: 0 18px 50px rgba(44, 87, 55, 0.12);
+	backdrop-filter: blur(10px);
+	text-align: center;
+}
+
+.eyebrow {
+	display: block;
+	width: fit-content;
+	margin: 0 auto 12px;
+	font-size: 1.5rem;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	color: #4f7d59;
+}
+
+h3 {
+	margin: 0;
+	font-size: clamp(1rem, 2vw, 1.2rem);
+	line-height: 1.05;
+	color: #044725;
+}
+
+.subtitle {
+	margin: 16px 0 28px;
+	margin-left: auto;
+	margin-right: auto;
+	max-width: 56ch;
+	font-size: 1.05rem;
+	line-height: 1.7;
+	color: #4f6758;
+}
+
+.actions {
+	margin-bottom: 24px;
+	display: flex;
+	justify-content: center;
+}
+
+button {
+	appearance: none;
+	border: 0;
+	border-radius: 999px;
+	padding: 14px 22px;
+	color: #f7fff7;
+	background: linear-gradient(135deg, #2f7d4f, #4fa86c);
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+	box-shadow: 0 12px 24px rgba(47, 125, 79, 0.22);
+	transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+button:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 16px 30px rgba(47, 125, 79, 0.26);
+	filter: brightness(1.03);
+}
+
+button:active {
+	transform: translateY(0);
+}
+
+.output {
+	margin: 0;
+	padding: 20px 22px;
+	border-radius: 18px;
+	background: #edf8ef;
+	border: 1px solid rgba(79, 125, 89, 0.18);
+	color: #234232;
+	line-height: 1.8;
+	text-align: left;
+}
+
+@media (max-width: 640px) {
+	body {
+		padding: 16px;
+	}
+
+	.card {
+		padding: 28px 22px;
+		border-radius: 20px;
+	}
+
+	.subtitle {
+		font-size: 1rem;
+	}
+}
